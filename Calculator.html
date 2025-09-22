@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="Val1"
+    placeholder="Enter Val1">
+    <input id="Val2"
+    placeholder="Enter Val2">
+    <button onclick="AddNumbers()">Sum</button>
+    <p id="plus"></p>
+  <script>
+    function AddNumbers(){
+        let a = document.getElementById("Val1").value;
+        let b = document.getElementById("Val2").value;
+        let add = Number(a) + Number (b);
+
+        document.getElementById("plus").innerHTML = "sum" + add;
+    };
+  </script>  
+</body>
+</html>
